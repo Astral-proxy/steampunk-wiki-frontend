@@ -1,0 +1,405 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+header {
+  background-color: #2c1e16;
+  color: #d4af37;
+  padding: 24px;
+  border-bottom: 3px solid #8b5a2b;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0;
+  color: #a9a9a9;
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  background-color: #2a2a2a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.product-card h3 {
+  margin-top: 0;
+  color: #d4af37;
+}
+
+.price {
+  font-weight: bold;
+  color: #8b5a2b;
+  margin-bottom: 10px;
+}
+
+/* --- Estilos para la Página de Detalles --- */
+.detalle-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.btn-regresar {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Columna izquierda toma el doble de espacio que la derecha */
+  gap: 30px;
+}
+
+.detalle-historia {
+  background-color: #2a2a2a;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #444;
+}
+
+.detalle-historia ul {
+  list-style-type: square;
+}
+
+.detalle-historia a, .ficha-datos a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.detalle-historia a:hover, .ficha-datos a:hover {
+  text-decoration: underline;
+}
+
+.detalle-ficha {
+  background-color: #23173b57;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #8b5a2b;
+}
+
+.ficha-imagen img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.ficha-datos p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.link-lore {
+  color: #d4af37;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 1px dashed #d4af37;
+  transition: all 0.3s;
+}
+
+.link-lore:hover {
+  background-color: #d4af37;
+  color: #1e1e1e;
+}
+
+/* =========================================
+   DISEÑO DE LA PÁGINA DE DETALLES (3 COLUMNAS)
+   ========================================= */
+
+.detalle-container {
+  max-width: 1300px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.btn-regresar {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-regresar:hover {
+  text-decoration: underline;
+}
+
+/* El secreto de las 3 columnas */
+.wiki-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr 320px; /* Izq: 220px, Centro: Resto, Der: 320px */
+  gap: 40px;
+  align-items: start;
+}
+
+/* --- Columna 1: Índice --- */
+.wiki-indice {
+  background-color: #2a2a2a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  position: sticky; /* Hace que te siga al bajar */
+  top: 20px;
+}
+
+.wiki-indice h3 {
+  margin-top: 0;
+  color: #d4af37;
+  border-bottom: 1px solid #555;
+  padding-bottom: 10px;
+}
+
+.wiki-indice ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wiki-indice li {
+  margin-bottom: 12px;
+}
+
+.wiki-indice a {
+  color: #a9a9a9;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.wiki-indice a:hover {
+  color: #fff;
+}
+
+/* --- Columna 2: Contenido (Centro) --- */
+.wiki-contenido {
+  background-color: transparent;
+}
+
+.wiki-contenido h1 {
+  margin-top: 0;
+  font-size: 2.5rem;
+  border-bottom: 2px solid #8b5a2b;
+  padding-bottom: 10px;
+}
+
+.texto-resumen {
+  font-size: 1.1rem;
+  color: #ccc;
+  border-left: 4px solid #8b5a2b;
+  padding-left: 15px;
+}
+
+.texto-largo {
+  line-height: 1.7;
+  font-size: 1.05rem;
+  margin-bottom: 40px;
+}
+
+/* --- Columna 3: Ficha Técnica (Derecha) --- */
+.wiki-ficha {
+  background-color: #23173b57;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #8b5a2b;
+  position: sticky; /* También te sigue al bajar */
+  top: 20px;
+}
+
+.ficha-imagen img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.ficha-datos p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+/* Enlaces del Lore dentro del texto */
+.link-lore {
+  color: #d4af37;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 1px dashed #d4af37;
+  transition: all 0.3s;
+}
+
+.link-lore:hover {
+  background-color: #d4af37;
+  color: #1e1e1e;
+}
+
+/* =========================================
+   NUEVO HOME (Buscador Minimalista)
+   ========================================= */
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: calc(100vh - 80px); /* Resta la altura del header */
+  padding-top: 10vh;
+}
+
+.search-wrapper {
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  z-index: 10;
+  padding: 0 20px;
+}
+
+.home-title {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #d4af37, #f3e5ab);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  color: #a9a9a9;
+  margin-bottom: 40px;
+}
+
+/* Barra de Búsqueda Moderna */
+.home-search-input {
+  width: 100%;
+  padding: 20px 30px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  border: 1px solid #444;
+  background-color: rgba(30, 30, 30, 0.7);
+  color: #fff;
+  outline: none;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.home-search-input:focus {
+  border-color: #d4af37;
+  box-shadow: 0 8px 32px rgba(212, 175, 55, 0.2);
+}
+
+.search-results {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.sin-resultados {
+  color: #888;
+  font-style: italic;
+  text-align: center;
+  width: 100%;
+}
+
+/* =========================================
+   FONDO ANIMADO (Efecto Gemini)
+   ========================================= */
+
+.hero-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background-color: #131314; /* Tono oscuro profundo */
+  overflow: hidden;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px); /* Difumina el círculo hasta volverlo una mancha suave */
+  animation: float 12s infinite ease-in-out alternate;
+}
+
+.blob.oro {
+  width: 500px;
+  height: 500px;
+  background: rgba(212, 175, 55, 0.12); /* Dorado Steampunk */
+  top: -10%;
+  left: 15%;
+  animation-delay: 0s;
+}
+
+.blob.purpura {
+  width: 600px;
+  height: 600px;
+  background: rgba(138, 43, 226, 0.12); /* Púrpura Místico */
+  bottom: -20%;
+  right: -10%;
+  animation-delay: 3s;
+}
+
+.blob.azul {
+  width: 450px;
+  height: 450px;
+  background: rgba(30, 144, 255, 0.12); /* Azul Etéreo */
+  top: 40%;
+  left: 50%;
+  animation-delay: 5s;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) scale(0.9);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate(50px, -50px) scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+/* --- Ajuste Responsivo para Laptops --- */
+@media (max-width: 1200px) {
+  .wiki-layout {
+    grid-template-columns: 200px 1fr 280px; /* Hace los menús laterales un poco más delgados */
+    gap: 20px; /* Reduce el espacio vacío entre columnas */
+  }
+}
+
+@media (max-width: 900px) {
+  .wiki-layout {
+    /* Si la pantalla es muy pequeña (tablet/móvil), pone la tarjeta arriba de la historia */
+    grid-template-columns: 1fr; 
+  }
+  .wiki-indice {
+    position: static;
+  }
+  .wiki-ficha {
+    position: static;
+    margin-bottom: 30px;
+  }
+}
